@@ -18,7 +18,7 @@ class Superheroe {
 }
 
 // Función para leer y ordenar los superhéroes
-export function leerSuperheroes (ruta) {
+export function leerSuperheroes(ruta) {
     const datos = fs.readFileSync(ruta, 'utf8');
     const superheroesArray = JSON.parse(datos);
 

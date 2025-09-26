@@ -50,5 +50,18 @@
         "habilidadEspecial": "Hechizos poderosos",
         "aliado": ["Wong"], 
         "enemigo": ["Dormammu"]
+    },
+    {
+        "id": 8,
+        "nombreSuperheroe": "Superman",
+        "nombreReal": "Clark Kent",
+        "nombreSociedad": "Hombre de Acero",
+        "edad": 35,
+        "planetaOrigen": "Krypton",
+        "debilidad": "Kryptonita",
+        "poder": ["Vuelo", "Súper fuerza", "Visión de rayos X", "Visión de calor", "Súper velocidad"],
+        "habilidadEspecial": "Sentido de la justicia inquebrantable",
+        "aliado": ["Batman", "Wonder Woman"],
+        "enemigo": ["Lex Luthor", "General Zod"]
     }
 ]

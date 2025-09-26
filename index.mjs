@@ -6,7 +6,7 @@ const archivoNuevos = './agregarSuperheroes.txt';
 // Agregar nuevos superheroes
 agregarSuperheroes(archivoOriginal, archivoNuevos);
 
-// Leer y mostrar la lista de superhéroes ordenada
+// Leer y mostrar la lista de superhéroes ordenada // ¿Podria leer algo que no actualizado?
 const superheroes = leerSuperheroes('./superheroes.txt');
 console.log('Superhéroes ordenados:');
 console.log(superheroes);
